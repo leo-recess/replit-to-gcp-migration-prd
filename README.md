@@ -1,0 +1,1 @@
+# RecapDeckGen: Replit → GCP Migration PRD\n\nComprehensive Product Requirements Document for migrating the RecapDeckGen campaign summary PDF generator from Replit to Google Cloud Platform.\n\nSee [PRD-replit-to-gcp-migration.md](PRD-replit-to-gcp-migration.md) for the full document.
